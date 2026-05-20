@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm install *)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(npm start *)",
+      "PowerShell(winget install *)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" --version)",
+      "PowerShell(git config *)",
+      "PowerShell(ssh-keygen *)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); ssh -T git@github.com -o StrictHostKeyChecking=accept-new 2>&1)",
+      "PowerShell(New-Item *)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); Set-Location \"D:\\\\cursor\\\\project\\\\first_cc\"; if \\(Test-Path \".git\"\\) { \"Already a git repo\"; git remote -v } else { \"Not a git repo yet\" })",
+      "PowerShell(gh *)",
+      "PowerShell(gh auth *)",
+      "PowerShell(git *)",
+      "PowerShell(Test-Path *)"
+    ]
+  }
+}

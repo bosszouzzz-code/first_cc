@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>土豆钟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Title bar -->
+    <div class="title-bar">
+      <span class="title">🍅 土豆钟</span>
+      <div class="title-actions">
+        <button id="btnPin" class="icon-btn" title="窗口置顶">📌</button>
+        <button id="btnMinimize" class="icon-btn" title="最小化">─</button>
+        <button id="btnClose" class="icon-btn close-btn" title="关闭">✕</button>
+      </div>
+    </div>
+
+    <!-- Timer ring -->
+    <div class="timer-ring-container">
+      <svg class="timer-ring" viewBox="0 0 200 200">
+        <circle class="ring-bg" cx="100" cy="100" r="88"
+          fill="none" stroke="#16213e" stroke-width="8" />
+        <circle id="ringProgress" class="ring-progress" cx="100" cy="100" r="88"
+          fill="none" stroke="#e94560" stroke-width="8"
+          stroke-linecap="round"
+          stroke-dasharray="552.92" stroke-dashoffset="0"
+          transform="rotate(-90 100 100)" />
+      </svg>
+      <div class="timer-display">
+        <div id="phaseLabel" class="phase-label">准备开始</div>
+        <div id="timerText" class="timer-text">25:00</div>
+        <div id="roundInfo" class="round-info">第 1 / 4 轮</div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="btnStart" class="btn btn-primary">开始专注</button>
+      <div class="btn-row">
+        <button id="btnPause" class="btn btn-secondary">暂停</button>
+        <button id="btnReset" class="btn btn-secondary">重置</button>
+        <button id="btnSkip" class="btn btn-secondary">跳过</button>
+      </div>
+    </div>
+
+    <!-- Round dots -->
+    <div class="round-dots" id="roundDots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </div>
+
+  <script src="timer.js"></script>
+</body>
+</html>
